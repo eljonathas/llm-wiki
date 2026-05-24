@@ -1,0 +1,32 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(./**)",
+      "Write(./wiki/**)",
+      "Write(./raw/**)",
+      "Edit(./wiki/**)",
+      "Edit(./CLAUDE.md)",
+      "Edit(./docs/**)",
+      "Bash(python3 tools/*.py:*)",
+      "Bash(python3 tools/*.py)",
+      "Bash(grep:*)",
+      "Bash(ls:*)",
+      "Bash(find ./wiki:*)",
+      "Bash(find ./raw:*)",
+      "Bash(cat ./wiki/**)",
+      "Bash(cat ./docs/**)",
+      "WebFetch(domain:export.arxiv.org)",
+      "WebFetch(domain:api.semanticscholar.org)",
+      "WebFetch(domain:api.openalex.org)"
+    ],
+    "deny": [
+      "Write(./raw/**)",
+      "Edit(./raw/**)",
+      "Bash(rm:*)",
+      "Bash(git push:*)"
+    ]
+  },
+  "env": {
+    "WIKI_USER_AGENT": "llm-wiki-research/1.0 (mailto:set-your-email@example.com)"
+  }
+}
